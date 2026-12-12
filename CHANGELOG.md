@@ -2,6 +2,13 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.5.3](https://github.com/arlequins/template-agent/compare/v0.5.2...v0.5.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** patch web and transitive dependencies ([#26](https://github.com/arlequins/template-agent/issues/26)) ([93fa5a7](https://github.com/arlequins/template-agent/commit/93fa5a72c7f2f08d7a1771cbc975546d63ecf281))
+
 ## [0.5.2](https://github.com/arlequins/template-agent/compare/v0.5.1...v0.5.2) (2026-11-09)
 
 
