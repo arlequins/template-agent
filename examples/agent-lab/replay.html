@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>AI Agent Engineering Lab · Evidence review</title>
+<link rel="stylesheet" href="./replay.css">
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><span aria-hidden="true" class="mark">∷</span> AI Agent Engineering Lab</div>
+<nav aria-label="Language"><a href="?lang=ko" lang="ko">한국어</a><a href="?lang=ja" lang="ja">日本語</a><a href="?lang=en" lang="en">EN</a></nav>
+</header>
+<div id="loading" role="status">Loading local results…</div>
+<article hidden>
+<p class="eyebrow" data-copy="tag"></p>
+<h1 data-copy="heading">Does a second try help?</h1>
+<p class="intro" data-copy="intro"></p>
+<section class="bench" aria-labelledby="policy">
+<div class="split">
+<h2 id="policy" data-copy="policy">Retry policy</h2>
+<div class="switch">
+<button id="once" type="button" data-copy="once" aria-pressed="true"></button>
+<button id="retry" type="button" data-copy="retry" aria-pressed="false"></button>
+</div></div>
+<div id="chart" class="chart"></div>
+<div class="summary" id="summary" role="status"></div>
+</section>
+<section class="desk" aria-labelledby="review">
+<div class="split"><h2 id="review" data-copy="review">Review a decision</h2>
+<label><span data-copy="model"></span> <select id="model"><option value="0">Qwen2.5 · 0.5B</option><option value="1" selected>Qwen3 · 0.6B</option></select></label></div>
+<div class="cases" id="cases"></div>
+<div class="paper">
+<div><div class="eyebrow" id="case-id"></div>
+<h3 id="question">Library question</h3><p data-copy="hint"></p>
+<div id="attempts"></div></div>
+<div class="decision"><strong data-copy="ask"></strong>
+<div class="choices"><button type="button" id="yes" data-copy="yes"></button><button type="button" id="no" data-copy="no"></button></div>
+<p id="verdict" role="status"></p>
+<button type="button" id="next" data-copy="next"></button></div>
+</div>
+<details><summary data-copy="all"></summary><ol id="evidence"></ol></details>
+</section>
+<footer><h2 data-copy="method">Method and limits</h2><p data-copy="notes"></p>
+<a href="https://github.com/arlequins/template-agent/tree/main/examples/agent-lab" data-copy="repo">Source and reproduction steps</a></footer>
+</article>
+</main>
+<script type="module" src="./replay.mjs"></script>
+</body>
+</html>

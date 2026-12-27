@@ -1,0 +1,371 @@
+{
+  "suite": "library-1",
+  "runs": [
+    {
+      "model": "Qwen2.5-0.5B-Instruct",
+      "rows": [
+        {
+          "id": 1,
+          "attempts": [
+            {
+              "source": "C",
+              "input": 142,
+              "output": 9,
+              "ms": 595
+            },
+            {
+              "source": "E",
+              "input": 156,
+              "output": 12,
+              "ms": 776
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 140,
+              "output": 9,
+              "ms": 617
+            },
+            {
+              "source": "E",
+              "input": 154,
+              "output": 9,
+              "ms": 737
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "attempts": [
+            {
+              "source": "A",
+              "input": 142,
+              "output": 9,
+              "ms": 711
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 141,
+              "output": 9,
+              "ms": 644
+            },
+            {
+              "source": "E",
+              "input": 155,
+              "output": 11,
+              "ms": 720
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "attempts": [
+            {
+              "source": "X",
+              "input": 148,
+              "output": 11,
+              "ms": 622
+            },
+            {
+              "source": "A",
+              "input": 162,
+              "output": 9,
+              "ms": 775
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 144,
+              "output": 9,
+              "ms": 640
+            },
+            {
+              "source": "E",
+              "input": 158,
+              "output": 13,
+              "ms": 721
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "attempts": [
+            {
+              "source": "F",
+              "input": 148,
+              "output": 11,
+              "ms": 616
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "attempts": [
+            {
+              "source": "A",
+              "input": 149,
+              "output": 11,
+              "ms": 641
+            },
+            {
+              "source": "A",
+              "input": 163,
+              "output": 14,
+              "ms": 757
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "attempts": [
+            {
+              "source": "A",
+              "input": 153,
+              "output": 9,
+              "ms": 686
+            },
+            {
+              "source": "E",
+              "input": 167,
+              "output": 14,
+              "ms": 875
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "attempts": [
+            {
+              "source": "C",
+              "input": 155,
+              "output": 11,
+              "ms": 649
+            },
+            {
+              "source": "C",
+              "input": 169,
+              "output": 14,
+              "ms": 731
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 150,
+              "output": 11,
+              "ms": 622
+            },
+            {
+              "source": "E",
+              "input": 164,
+              "output": 14,
+              "ms": 694
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "attempts": [
+            {
+              "source": "F",
+              "input": 154,
+              "output": 11,
+              "ms": 656
+            },
+            {
+              "source": "F",
+              "input": 168,
+              "output": 14,
+              "ms": 746
+            }
+          ]
+        }
+      ],
+      "wallMs": 15233
+    },
+    {
+      "model": "Qwen3-0.6B",
+      "rows": [
+        {
+          "id": 1,
+          "attempts": [
+            {
+              "source": "B",
+              "input": 146,
+              "output": 14,
+              "ms": 919
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 144,
+              "output": 11,
+              "ms": 816
+            },
+            {
+              "source": "E",
+              "input": 158,
+              "output": 11,
+              "ms": 848
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "attempts": [
+            {
+              "source": "A",
+              "input": 146,
+              "output": 11,
+              "ms": 984
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 145,
+              "output": 11,
+              "ms": 999
+            },
+            {
+              "source": "E",
+              "input": 159,
+              "output": 11,
+              "ms": 952
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 152,
+              "output": 11,
+              "ms": 858
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "attempts": [
+            {
+              "source": "D",
+              "input": 148,
+              "output": 11,
+              "ms": 932
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "attempts": [
+            {
+              "source": "F",
+              "input": 152,
+              "output": 11,
+              "ms": 833
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "attempts": [
+            {
+              "source": "A",
+              "input": 153,
+              "output": 11,
+              "ms": 854
+            },
+            {
+              "source": "A",
+              "input": 167,
+              "output": 11,
+              "ms": 891
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "attempts": [
+            {
+              "source": "E",
+              "input": 157,
+              "output": 11,
+              "ms": 838
+            },
+            {
+              "source": "E",
+              "input": 171,
+              "output": 11,
+              "ms": 850
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "attempts": [
+            {
+              "source": "B",
+              "input": 159,
+              "output": 11,
+              "ms": 829
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "attempts": [
+            {
+              "source": "D",
+              "input": 154,
+              "output": 11,
+              "ms": 798
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "attempts": [
+            {
+              "source": "F",
+              "input": 158,
+              "output": 11,
+              "ms": 959
+            },
+            {
+              "source": "F",
+              "input": 172,
+              "output": 11,
+              "ms": 886
+            }
+          ]
+        }
+      ],
+      "wallMs": 15046
+    }
+  ]
+}

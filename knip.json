@@ -16,7 +16,12 @@
       "entry": [
         "scripts/**/*.mjs",
         "examples/agent-lab/serve.mjs",
+        "examples/agent-lab/measure.mjs",
+        "examples/agent-lab/export.mjs",
+        "examples/agent-lab/compare.mjs",
+        "examples/agent-lab/*.test.mjs",
         "examples/agent-lab/view.mjs",
+        "examples/agent-lab/replay.mjs",
         "tests/load/**/*.js",
         "turbo/generators/config.ts"
       ]
