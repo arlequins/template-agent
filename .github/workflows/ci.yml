@@ -89,6 +89,9 @@ jobs:
       - name: Test runtime and template initializer
         run: pnpm test:runtime && pnpm test:template-init
 
+      - name: Check offline agent lab
+        run: node --test examples/agent-lab/lab.test.mjs
+
   template-output:
     strategy:
       fail-fast: false

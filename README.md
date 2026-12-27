@@ -1,8 +1,20 @@
 # template-agent
 
-A provider-neutral conversational AI-agent template built on
-`template-t3-turbo-sst`. It starts locally with MinIO, Ollama, and the included
-OIDC mock, then adds AWS services only when a feature needs them.
+Build a conversational assistant with local Ollama inference, MinIO storage
+and a development identity provider. The default runtime does not need
+PostgreSQL or an AWS account.
+
+## Choose a first run
+
+| Goal | Path |
+| --- | --- |
+| Explore parallel tasks, review, retries and approval offline | [AI Agent Engineering Lab](examples/agent-lab/README.md) |
+| Run a chat application with a local model | [Local quickstart](#local-quickstart) |
+| Rename a clean copy for your own application | [Create a project](#create-a-project) |
+| Build document search and citation evaluation with PostgreSQL | [Knowledge starter](https://github.com/arlequins/template-knowledge-agent) |
+
+The lab runs on Node.js alone. The chat application requires the services
+listed below. The lab never starts those services or calls a paid model.
 
 ## Cost-aware defaults
 
@@ -15,10 +27,6 @@ OIDC mock, then adds AWS services only when a feature needs them.
   infrastructure is within a free-tier allowance.
 
 See [Optional Aurora PostgreSQL with SST](./docs/aurora-sst.md).
-
-**v1.0.1** - A reusable pnpm monorepo template for a client-only Next.js
-frontend, Hono and tRPC API, Drizzle PostgreSQL persistence, OIDC authentication,
-and optional SST batch and deployment infrastructure.
 
 ## Stack
 
@@ -69,7 +77,7 @@ pnpm template:init -- --name customer-portal --scope @company --domain customer.
 pnpm install
 ```
 
-The minimal preset keeps `web + api + trpc + db`. Use `--features` to select
+The minimal preset retains authentication. The default agent stores conversation events in S3-compatible storage. Use `--features` to select
 `auth`, `batch`, `sst`, or `example-ui`. `--prune` physically removes omitted
 modules and the lockfile; the next install creates a lockfile for the selected
 composition.
