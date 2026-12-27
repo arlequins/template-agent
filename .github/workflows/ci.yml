@@ -90,7 +90,7 @@ jobs:
         run: pnpm test:runtime && pnpm test:template-init
 
       - name: Check offline agent lab
-        run: node --test examples/agent-lab/lab.test.mjs
+        run: node --test examples/agent-lab/lab.test.mjs examples/agent-lab/suite.test.mjs
 
   template-output:
     strategy:

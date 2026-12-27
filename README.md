@@ -8,13 +8,12 @@ PostgreSQL or an AWS account.
 
 | Goal | Path |
 | --- | --- |
-| Explore parallel tasks, review, retries and approval offline | [AI Agent Engineering Lab](examples/agent-lab/README.md) |
+| Compare real local model runs and practice human approval | [AI Agent Engineering Lab](examples/agent-lab/README.md) |
 | Run a chat application with a local model | [Local quickstart](#local-quickstart) |
 | Rename a clean copy for your own application | [Create a project](#create-a-project) |
 | Build document search and citation evaluation with PostgreSQL | [Knowledge starter](https://github.com/arlequins/template-knowledge-agent) |
 
-The lab runs on Node.js alone. The chat application requires the services
-listed below. The lab never starts those services or calls a paid model.
+The replay and approval simulator run on Node.js alone. Remeasuring the two small local models also needs llama.cpp and the pinned weights. The lab does not start chat services or call a hosted model.
 
 ## Cost-aware defaults
 
