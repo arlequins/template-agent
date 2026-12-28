@@ -2,6 +2,21 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.6.0](https://github.com/arlequins/template-agent/compare/v0.5.3...v0.6.0) (2026-12-27)
+
+
+### Features
+
+* add an offline agent evaluation lab with human approval ([#31](https://github.com/arlequins/template-agent/issues/31)) ([31484b0](https://github.com/arlequins/template-agent/commit/31484b08f532d15165f7c23429705c230f86f192))
+* measure bounded local inference and replay citation retries ([0d0bed5](https://github.com/arlequins/template-agent/commit/0d0bed53be31551575fbfd6eb43292d24d0a39ac))
+* measure local citation selection and replay retry costs ([#32](https://github.com/arlequins/template-agent/issues/32)) ([0d0bed5](https://github.com/arlequins/template-agent/commit/0d0bed53be31551575fbfd6eb43292d24d0a39ac))
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#28](https://github.com/arlequins/template-agent/issues/28)) ([cd6e0a7](https://github.com/arlequins/template-agent/commit/cd6e0a789e403a4629695c0a09ab3f32d0596bb6))
+* **deps:** secure remaining dependencies ([#30](https://github.com/arlequins/template-agent/issues/30)) ([c8ead2c](https://github.com/arlequins/template-agent/commit/c8ead2c1b3a5c216991df914ca2129b750006796))
+
 ## [0.5.3](https://github.com/arlequins/template-agent/compare/v0.5.2...v0.5.3) (2026-12-12)
 
 
